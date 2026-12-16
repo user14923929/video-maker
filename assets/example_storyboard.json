@@ -1,0 +1,11 @@
+{
+  "width": 1280, "height": 720, "fps": 30,
+  "fade_in": 0.5, "fade_out": 1.0,
+  "audio": {"file": "music.mp3", "volume": 0.4},
+  "scenes": [
+    {"type": "text", "title": "Привет, мир!", "subtitle": "Видео из скилла", "duration": 3, "animation": "slide_up"},
+    {"type": "image", "path": "pic.png", "caption": "Ken Burns эффект", "duration": 3, "zoom": 1.2},
+    {"type": "clip", "path": "clip.mp4", "duration": 3, "speed": 1.0, "caption": "Клип с подписью", "transition": {"type": "wipeleft", "duration": 0.5}},
+    {"type": "text", "title": "Конец", "subtitle": "Спасибо за просмотр", "animation": "typewriter", "duration": 3, "background": ["#0f2027", "#2c5364"]}
+  ]
+}
